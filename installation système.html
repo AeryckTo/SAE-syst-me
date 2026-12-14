@@ -20,7 +20,7 @@
         <div class="offcanvas-body">
           <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
             <li class="nav-item">
-              <a class="nav-link active" href="page d'accuiel.html">Page d'acceuil</a>
+              <a class="nav-link active" href="index.html">Page d'acceuil</a>
             </li>
             <li class="nav-item">
               <a class="nav-link" href="Commentaire vidéo.html">Commentaire vidéo</a>
@@ -57,7 +57,7 @@
           <div class="card-body">
             <span class="badge bg-primary text-dark mb-2">Étape 1</span>
             <h5 class="card-title">Page de VirtualBox</h5>
-            <p class="card-text">Un court résumé pour présenter le premier thème avec une image au-dessus.</p>
+            <p class="card-text">La page d'ouverture de VirtualBox où on va appuiyer sur le button nouvelle pour créer la machine virtuelle</p>
           </div>
         </article>
       </div>
@@ -68,7 +68,7 @@
           <div class="card-body">
             <span class="badge bg-primary text-dark mb-2">Étape 2</span>
             <h5 class="card-title">Initialisation de la VM Ubuntu</h5>
-            <p class="card-text">Tu peux mettre un texte un peu plus long ici, toutes les cases garderont la même hauteur.</p>
+            <p class="card-text">Cela nous ouvre une page où on va mettre l'image d'ISO (Ubuntu) pour créer la machine virtuel Linux et on met comme nom SAE</p>
           </div>
         </article>
       </div>
@@ -79,7 +79,7 @@
           <div class="card-body">
             <span class="badge bg-primary text-dark mb-2">Étape 3</span>
             <h5 class="card-title">Nom et mot de passe</h5>
-            <p class="card-text">Configuration des identifiants de base de la machine.</p>
+            <p class="card-text">Ici, on configure le nom du compte avec le nom d'un de nos membres et on définit un mot de passe.</p>
           </div>
         </article>
       </div>
@@ -90,7 +90,7 @@
           <div class="card-body">
             <span class="badge bg-primary text-dark mb-2">Étape 4</span>
             <h5 class="card-title">Configuration de l'espace</h5>
-            <p class="card-text">Allocation de la mémoire et du disque dur virtuel.</p>
+            <p class="card-text">On va mettre un peu moins de la moitié de la mémoire et des coeurs de la machines pour permettre un bon fonctionnement et 25 Go pour avoir assez d'espace pour installé Linux avec tout les outils informatiques.</p>
           </div>
         </article>
       </div>
@@ -106,7 +106,7 @@
           <div class="card-body">
             <span class="badge bg-warning text-dark mb-2">Étape 5</span>
             <h5 class="card-title">Création d'un utilisateur admin</h5>
-            <p class="card-text">Mise en place du compte administrateur principal.</p>
+            <p class="card-text">Pour créer un admin on va utilisé la commande sudo pour avoir les droits d'un super utilisation et utiliser la commande adduser pour créer un utilisiateur normal qui a pour nom Admin</p>
           </div>
         </article>
       </div>
@@ -117,7 +117,7 @@
           <div class="card-body">
             <span class="badge bg-warning text-dark mb-2">Étape 6</span>
             <h5 class="card-title">Création de deux autres utilisateurs</h5>
-            <p class="card-text">Ajout des comptes utilisateurs supplémentaires.</p>
+            <p class="card-text">On fait la même étapes mais pour des utilisateurs binomes 1 et 2</p>
           </div>
         </article>
       </div>
@@ -128,7 +128,7 @@
           <div class="card-body">
             <span class="badge bg-warning text-dark mb-2">Étape 7</span>
             <h5 class="card-title">Création du groupe</h5>
-            <p class="card-text">Description de cette étape.</p>
+            <p class="card-text">On utilise la commande addgroup pour créer un groupe au sein de la machine</p>
           </div>
         </article>
       </div>
@@ -139,7 +139,7 @@
           <div class="card-body">
             <span class="badge bg-warning text-dark mb-2">Étape 8</span>
             <h5 class="card-title">Ajouter les utilisateurs dans le groupe</h5>
-            <p class="card-text">Description de cette étape.</p>
+            <p class="card-text">On utilise addgroup pour ajouté nos 3 utilisateurs</p>
           </div>
         </article>
       </div>
@@ -150,7 +150,7 @@
           <div class="card-body">
             <span class="badge bg-warning text-dark mb-2">Étape 9</span>
             <h5 class="card-title">Donner les droits admins à l'admin</h5>
-            <p class="card-text">Description de cette étape.</p>
+            <p class="card-text"> On utilise usermod pour changer le status d'un utilisateur, puis les options -aG permets de garder les groupes de l'utilisateurs. Enfin on utilise sudo pour définir que l'utilisateur ciblé va avoir les droits admins.</p>
           </div>
         </article>
       </div>
@@ -161,7 +161,7 @@
           <div class="card-body">
             <span class="badge bg-warning text-dark mb-2">Étape 10</span>
             <h5 class="card-title">Vérification des membres du groupe</h5>
-            <p class="card-text">Description de cette étape.</p>
+            <p class="card-text">On utilise la commande groups pour voir les groupes des utilisateurs. On voit que les Binomes sont des utilisateurs normals et qu'admin a les droits dans le groupe;</p>
           </div>
         </article>
       </div>
@@ -172,7 +172,7 @@
           <div class="card-body">
             <span class="badge bg-warning text-dark mb-2">Étape 11</span>
             <h5 class="card-title">Personnalisation du prompt de commande pour l'admin</h5>
-            <p class="card-text">Description de cette étape.</p>
+            <p class="card-text">Pour personnaliser le prompt de commande on doit changer la variable PS1. Le début de la variable permet d'afficher en rouge. Puis, on affiche le répertoire maison d'admin avec un $ qui suit. Enfin on remet la couleur par défaut pour ce qu'on va écrire. Et on l'envoir directement dans le bashrc et on relance bashrc pour l'appliquer.</p>
           </div>
         </article>
       </div>
@@ -182,7 +182,7 @@
           <div class="card-body">
             <span class="badge bg-warning text-dark mb-2">Étape 12</span>
             <h5 class="card-title">Personnalisation du prompt de commande pour l'utilisateur 1</h5>
-            <p class="card-text">Description de cette étape.</p>
+            <p class="card-text">La même manipulation que pour admin</p>
           </div>
         </article>
       </div>
@@ -192,7 +192,7 @@
           <div class="card-body">
             <span class="badge bg-warning text-dark mb-2">Étape 13</span>
             <h5 class="card-title">Personnalisation du prompt de commande pour l'utilisateur 2</h5>
-            <p class="card-text">Description de cette étape.</p>
+            <p class="card-text">La même manipulation que pour admin</p>
           </div>
         </article>
       </div>
@@ -208,7 +208,7 @@
           <div class="card-body">
             <span class="badge bg-success text-dark mb-2">Étape 14</span>
             <h5 class="card-title">Installation de Git, Node.js, npm, PHP et Composer</h5>
-            <p class="card-text">Description de cette étape.</p>
+            <p class="card-text">Dans un premier temps on lance une commande pour vérifier que la machine est à jour et on utilise la commande apt install pour installer tout les composants demandé</p>
           </div>
         </article>
           </div>
@@ -218,7 +218,7 @@
           <div class="card-body">
             <span class="badge bg-success text-dark mb-2">Étape 15</span>
             <h5 class="card-title">Vérification d'installation de Git, Node.js, npm, PHP et Composer</h5>
-            <p class="card-text">Description de cette étape.</p>
+            <p class="card-text">On écrire le nom de chaque module avec l'option pour afficher sa version.</p>
           </div>
         </article>
           </div>
@@ -228,7 +228,7 @@
           <div class="card-body">
             <span class="badge bg-success text-dark mb-2">Étape 16</span>
             <h5 class="card-title">Configuration du git pour l'admin</h5>
-            <p class="card-text">Description de cette étape.</p>
+            <p class="card-text">On utilise la commande git config --global user .name ou email pour configurer le nom et l'email de git et on vérifie avec la commande git config --list</p>
           </div>
         </article>
           </div>
@@ -238,7 +238,7 @@
           <div class="card-body">
             <span class="badge bg-success text-dark mb-2">Étape 17</span>
             <h5 class="card-title">Configuration du git pour l'utilisateur</h5>
-            <p class="card-text">Description de cette étape.</p>
+            <p class="card-text">On fait la même chose pour les utilisateurs.</p>
           </div>
         </article>
           </div>

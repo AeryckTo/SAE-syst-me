@@ -1,0 +1,43 @@
+
+
+h1 {
+    color:blue;
+}
+h2 {
+    color:darkblue;
+}
+
+.card{
+    border-color:aqua;
+}
+.timeline {
+  position: relative;
+  list-style: none;
+}
+
+.timeline .timeline-item {
+  position: relative;
+}
+
+.timeline .timeline-item:before {
+  content: "";
+  position: absolute;
+  background-color:black;
+  left: -24.5px;
+  top: 5px;
+  border-radius: 50%;
+  height: 11px;
+  width: 11px;
+}
+
+.timeline .timeline-item:after {
+  content: "";
+  position: absolute;
+  display: block;
+  background-color:black;
+  left: -19.5px; /* Centre exact du point (-24.5px + 5.5px - 0.5px) */
+  top: 10px;    /* Démarre pile au centre vertical du point (5px + 5.5px) */
+  bottom: -70px;
+  width: 1px;
+}
+
